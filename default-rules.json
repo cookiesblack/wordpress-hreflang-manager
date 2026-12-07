@@ -1,0 +1,261 @@
+[
+    {
+        "page": "https://dexindo.com/en/",
+        "id": "https://dexindo.com/",
+        "en": "https://dexindo.com/en/",
+        "x_default": "https://dexindo.com/en/",
+        "enabled": true
+    },
+    {
+        "page": "https://dexindo.com/en/products/",
+        "id": "https://dexindo.com/products/",
+        "en": "https://dexindo.com/en/products/",
+        "x_default": "",
+        "enabled": true
+    },
+    {
+        "page": "https://dexindo.com/en/product-tag/multi-gas/",
+        "id": "https://dexindo.com/product-tag/multi-gas/",
+        "en": "https://dexindo.com/en/product-tag/multi-gas/",
+        "x_default": "",
+        "enabled": true
+    },
+    {
+        "page": "https://dexindo.com/en/product-tag/single-gas/",
+        "id": "https://dexindo.com/product-tag/single-gas/",
+        "en": "https://dexindo.com/en/product-tag/single-gas/",
+        "x_default": "",
+        "enabled": true
+    },
+    {
+        "page": "https://dexindo.com/en/brand/honeywell-gas-detector/",
+        "id": "https://dexindo.com/brand/honeywell/",
+        "en": "https://dexindo.com/en/brand/honeywell-gas-detector/",
+        "x_default": "",
+        "enabled": true
+    },
+    {
+        "page": "https://dexindo.com/en/products/portable-gas-detector/",
+        "id": "https://dexindo.com/portable-gas-detector/",
+        "en": "https://dexindo.com/en/products/portable-gas-detector/",
+        "x_default": "",
+        "enabled": true
+    },
+    {
+        "page": "https://dexindo.com/en/products/transportable-gas-detector/",
+        "id": "https://dexindo.com/transportable-gas-detector/",
+        "en": "https://dexindo.com/en/products/transportable-gas-detector/",
+        "x_default": "",
+        "enabled": true
+    },
+    {
+        "page": "https://dexindo.com/en/services/",
+        "id": "https://dexindo.com/layanan/",
+        "en": "https://dexindo.com/en/services/",
+        "x_default": "",
+        "enabled": true
+    },
+    {
+        "page": "https://dexindo.com/en/services/calibration-gas-detector/",
+        "id": "https://dexindo.com/layanan/kalibrasi-gas-detector/",
+        "en": "https://dexindo.com/en/services/calibration-gas-detector/",
+        "x_default": "",
+        "enabled": true
+    },
+    {
+        "page": "https://dexindo.com/en/services/rental-gas-detector/",
+        "id": "https://dexindo.com/layanan/sewa-gas-detector/",
+        "en": "https://dexindo.com/en/services/rental-gas-detector/",
+        "x_default": "",
+        "enabled": true
+    },
+    {
+        "page": "https://dexindo.com/en/singapore/honeywell-gas-detector-distributor/",
+        "id": "",
+        "en": "",
+        "x_default": "",
+        "enabled": false
+    },
+    {
+        "page": "https://dexindo.com/en/malaysia/honeywell-gas-detector-distributor/",
+        "id": "",
+        "en": "",
+        "x_default": "",
+        "enabled": false
+    },
+    {
+        "page": "https://dexindo.com/en/thailand/honeywell-gas-detector-distributor/",
+        "id": "",
+        "en": "",
+        "x_default": "",
+        "enabled": false
+    },
+    {
+        "page": "https://dexindo.com/en/philippines/honeywell-gas-detector-distributor/",
+        "id": "",
+        "en": "",
+        "x_default": "",
+        "enabled": false
+    },
+    {
+        "page": "https://dexindo.com/en/about-us/",
+        "id": "https://dexindo.com/tentang-kami/",
+        "en": "https://dexindo.com/en/about-us/",
+        "x_default": "",
+        "enabled": true
+    },
+    {
+        "page": "https://dexindo.com/en/contact-us/",
+        "id": "https://dexindo.com/kontak-kami/",
+        "en": "https://dexindo.com/en/contact-us/",
+        "x_default": "",
+        "enabled": true
+    },
+    {
+        "page": "https://dexindo.com/en/blog/",
+        "id": "https://dexindo.com/blog/",
+        "en": "https://dexindo.com/en/blog/",
+        "x_default": "",
+        "enabled": true
+    },
+    {
+        "page": "https://dexindo.com/en/blog/category/company-update/",
+        "id": "https://dexindo.com/blog/category/berita-perusahaan/",
+        "en": "https://dexindo.com/en/blog/category/company-update/",
+        "x_default": "",
+        "enabled": true
+    },
+    {
+        "page": "https://dexindo.com/en/blog/category/gas-detector/",
+        "id": "https://dexindo.com/blog/category/gas-detector/",
+        "en": "https://dexindo.com/en/blog/category/gas-detector/",
+        "x_default": "",
+        "enabled": true
+    },
+    {
+        "page": "https://dexindo.com/en/blog/category/gas-detector-callibration/",
+        "id": "https://dexindo.com/blog/category/kalibrasi-gas-detector/",
+        "en": "https://dexindo.com/en/blog/category/gas-detector-callibration/",
+        "x_default": "",
+        "enabled": true
+    },
+    {
+        "page": "https://dexindo.com/en/blog/category/safety-knowledge/",
+        "id": "https://dexindo.com/blog/category/edukasi-keselamatan/",
+        "en": "https://dexindo.com/en/blog/category/safety-knowledge/",
+        "x_default": "",
+        "enabled": true
+    },
+    {
+        "page": "https://dexindo.com/en/apply-distributor-partner-dexindo/",
+        "id": "https://dexindo.com/apply-distributor-partner-dexindo/",
+        "en": "https://dexindo.com/en/apply-distributor-partner-dexindo/",
+        "x_default": "",
+        "enabled": true
+    },
+    {
+        "page": "https://dexindo.com/en/privacy-policy/",
+        "id": "https://dexindo.com/kebijakan-privasi/",
+        "en": "https://dexindo.com/en/privacy-policy/",
+        "x_default": "",
+        "enabled": true
+    },
+    {
+        "page": "https://dexindo.com/en/faq/",
+        "id": "https://dexindo.com/pertanyaan-umum/",
+        "en": "https://dexindo.com/en/faq/",
+        "x_default": "",
+        "enabled": true
+    },
+    {
+        "page": "https://dexindo.com/en/products/portable-gas-detector/intellidox-automated-test-and-calibration-docking-station/",
+        "id": "https://dexindo.com/products/transportable-gas-detector/rae-systems-meshguard-stainless-steel-detector-hydrogen-sulfide-high-range/",
+        "en": "https://dexindo.com/en/products/portable-gas-detector/intellidox-automated-test-and-calibration-docking-station/",
+        "x_default": "",
+        "enabled": true
+    },
+    {
+        "page": "https://dexindo.com/en/products/portable-gas-detector/spm-flex-high-tech-semiconductor/",
+        "id": "https://dexindo.com/products/portable-gas-detector/spm-flex-high-tech-semiconductor/",
+        "en": "https://dexindo.com/en/products/portable-gas-detector/spm-flex-high-tech-semiconductor/",
+        "x_default": "",
+        "enabled": true
+    },
+    {
+        "page": "https://dexindo.com/en/products/transportable-gas-detector/rae-systems-meshguard-stainless-steel-detector-hydrogen-sulfide-high-range/",
+        "id": "https://dexindo.com/products/portable-gas-detector/intellidox-automated-test-and-calibration-docking-station/",
+        "en": "https://dexindo.com/en/products/transportable-gas-detector/rae-systems-meshguard-stainless-steel-detector-hydrogen-sulfide-high-range/",
+        "x_default": "",
+        "enabled": true
+    },
+    {
+        "page": "https://dexindo.com/en/products/transportable-gas-detector/arearae-plus-gas-detection/",
+        "id": "https://dexindo.com/products/portable-gas-detector/honeywell-bw-solo-single-gas-detector-standar-yellow/",
+        "en": "https://dexindo.com/en/products/transportable-gas-detector/arearae-plus-gas-detection/",
+        "x_default": "",
+        "enabled": true
+    },
+    {
+        "page": "https://dexindo.com/en/products/transportable-gas-detector/honeywell-bw-rigrat/",
+        "id": "https://dexindo.com/products/portable-gas-detector/honeywell-bw-flex/",
+        "en": "https://dexindo.com/en/products/transportable-gas-detector/honeywell-bw-rigrat/",
+        "x_default": "",
+        "enabled": true
+    },
+    {
+        "page": "https://dexindo.com/en/products/transportable-gas-detector/arearae-pro-gas-detector-transportable/",
+        "id": "https://dexindo.com/products/portable-gas-detector/honeywell-bw-icon-multi-gas-detector/",
+        "en": "https://dexindo.com/en/products/transportable-gas-detector/arearae-pro-gas-detector-transportable/",
+        "x_default": "",
+        "enabled": true
+    },
+    {
+        "page": "https://dexindo.com/en/products/portable-gas-detector/honeywell-bw-solo-single-gas-detector-standar-yellow/",
+        "id": "https://dexindo.com/products/portable-gas-detector/gas-detector-honeywell-bw-clip4/",
+        "en": "https://dexindo.com/en/products/portable-gas-detector/honeywell-bw-solo-single-gas-detector-standar-yellow/",
+        "x_default": "",
+        "enabled": true
+    },
+    {
+        "page": "https://dexindo.com/en/products/portable-gas-detector/honeywell-bw-max-xt-ii-multi-gas-detector/",
+        "id": "https://dexindo.com/products/portable-gas-detector/honeywell-bw-ultra-4-gas-detector/",
+        "en": "https://dexindo.com/en/products/portable-gas-detector/honeywell-bw-max-xt-ii-multi-gas-detector/",
+        "x_default": "",
+        "enabled": true
+    },
+    {
+        "page": "https://dexindo.com/en/products/portable-gas-detector/honeywell-microclip-xl-gas-portable-detector/",
+        "id": "https://dexindo.com/products/portable-gas-detector/honeywell-microclip-xl-gas-portable-detector/",
+        "en": "https://dexindo.com/en/products/portable-gas-detector/honeywell-microclip-xl-gas-portable-detector/",
+        "x_default": "",
+        "enabled": true
+    },
+    {
+        "page": "https://dexindo.com/en/products/portable-gas-detector/honeywell-bw-ultra-4-gas-detector/",
+        "id": "https://dexindo.com/products/portable-gas-detector/honeywell-bw-max-xt-ii-multi-gas-detector/",
+        "en": "https://dexindo.com/en/products/portable-gas-detector/honeywell-bw-ultra-4-gas-detector/",
+        "x_default": "",
+        "enabled": true
+    },
+    {
+        "page": "https://dexindo.com/en/products/portable-gas-detector/gas-detector-honeywell-bw-clip4/",
+        "id": "https://dexindo.com/products/transportable-gas-detector/honeywell-bw-rigrat/",
+        "en": "https://dexindo.com/en/products/portable-gas-detector/gas-detector-honeywell-bw-clip4/",
+        "x_default": "",
+        "enabled": true
+    },
+    {
+        "page": "https://dexindo.com/en/products/portable-gas-detector/honeywell-bw-icon-multi-gas-detector/",
+        "id": "https://dexindo.com/products/transportable-gas-detector/arearae-pro-gas-detector-transportable/",
+        "en": "https://dexindo.com/en/products/portable-gas-detector/honeywell-bw-icon-multi-gas-detector/",
+        "x_default": "",
+        "enabled": true
+    },
+    {
+        "page": "https://dexindo.com/en/products/portable-gas-detector/honeywell-bw-flex/",
+        "id": "https://dexindo.com/products/transportable-gas-detector/arearae-plus-gas-detection/",
+        "en": "https://dexindo.com/en/products/portable-gas-detector/honeywell-bw-flex/",
+        "x_default": "",
+        "enabled": true
+    }
+]
