@@ -3,7 +3,7 @@
  * Plugin Name: Hreflang & Href Manager
  * Description: Kelola hreflang untuk Artikel, Produk WooCommerce, Page, Elementor Template, dan URL arsip/kategori melalui dashboard WordPress.
  * Version: 1.2.3
- * Author: Digital Marketing Adhigana Group
+ * Author: github.com/cookiesblack
  * Requires at least: 6.0
  * Requires PHP: 7.4
  * Text Domain: hreflang-href-manager
