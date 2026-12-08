@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Hreflang & Href Manager
  * Description: Kelola hreflang untuk Artikel, Produk WooCommerce, Page, dan URL arsip/kategori melalui dashboard WordPress.
- * Version: 1.1.0
+ * Version: 1.1.1
  * Author: Digital Marketing Adhigana Group
  * Requires at least: 6.0
  * Requires PHP: 7.4
@@ -81,7 +81,7 @@ final class HHM_Hreflang_Href_Manager {
      * Add mapping fields to WordPress Posts, Pages, and WooCommerce Products.
      */
     public function register_meta_boxes() {
-        $screens = ['post', 'page', 'product'];
+        $screens = ['post', 'page', 'product', 'elementor_library'];
 
         foreach ($screens as $screen) {
             add_meta_box(
